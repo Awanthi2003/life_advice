@@ -1,0 +1,130 @@
+:root {
+    /* Primary Colors - Blue Theme */
+    --primary-color: #3800b0;
+    /* Bright Blue */
+    --primary-dark: #011643;
+    /* Darker Blue */
+    --secondary-color: #cd87ce;
+    /* Deep Blue */
+    --accent-color: #60a5fa;
+    /* Light Blue */
+    --success-color: #10b981;
+    /* Teal Blue */
+    --warning-color: #f59e0b;
+    /* Amber (for warnings) */
+    --danger-color: #ef4444;
+    /* Red (for danger) */
+
+    /* Blue Accent Colors */
+    --chaos-green: #22d3ee;
+    /* Cyan Blue */
+    --toxic-purple: #6366f1;
+    /* Indigo Blue */
+    --nightmare-red: #7c3aed;
+    /* Deep Indigo */
+    --vomit-yellow: #3b82f6;
+    /* Blue */
+
+    /* Dark Backgrounds - Dramatic and Moody */
+    --bg-primary: #0d1117;
+    /* Almost Black */
+    --bg-secondary: #161b22;
+    /* Dark Gray */
+    --bg-tertiary: #21262d;
+    /* Medium Dark Gray */
+    --bg-card: #1c2128;
+    /* Card Background */
+    --bg-card-hover: #262c36;
+    /* Card Hover */
+
+    /* Text Colors */
+    --text-primary: #f0f6fc;
+    /* Almost White */
+    --text-secondary: #8b949e;
+    /* Light Gray */
+    --text-muted: #6e7681;
+    /* Muted Gray */
+    --text-accent: #60a5fa;
+    /* Light Blue Text */
+    --text-chaos: #3b82f6;
+    /* Blue Text */
+
+    /* Borders */
+    --border-color: #30363d;
+    /* Dark Border */
+    --border-accent: #3b82f6;
+    /* Blue Border */
+    --border-chaos: #1e40af;
+    /* Deep Blue Border */
+    --border-radius: 12px;
+    --border-radius-lg: 16px;
+
+    /* Blue Gradients */
+    --gradient-chaos: linear-gradient(135deg, #3b82f6, #2563eb, #60a5fa);
+    --gradient-nightmare: linear-gradient(45deg, #1e3a8a, #2563eb, #3b82f6);
+    --gradient-toxic: linear-gradient(90deg, #22d3ee, #6366f1, #3b82f6);
+    --gradient-vomit: linear-gradient(180deg, #60a5fa, #3b82f6, #2563eb);
+
+    /* Shadows - Blue Theme */
+    --shadow-sm: 0 1px 2px 0 rgba(59, 130, 246, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(59, 130, 246, 0.2), 0 2px 4px -2px rgba(37, 99, 235, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(59, 130, 246, 0.3), 0 4px 6px -4px rgba(37, 99, 235, 0.2);
+    --shadow-xl: 0 20px 25px -5px rgba(59, 130, 246, 0.4), 0 8px 10px -6px rgba(37, 99, 235, 0.3);
+    --shadow-chaos: 0 0 20px rgba(96, 165, 250, 0.5);
+    --shadow-nightmare: 0 0 30px rgba(37, 99, 235, 0.6);
+
+    /* Spacing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+
+    /* Typography */
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 1.875rem;
+    --font-size-4xl: 2.25rem;
+
+    /* Transitions */
+    --transition-fast: 150ms ease-in-out;
+    --transition-normal: 250ms ease-in-out;
+    --transition-slow: 350ms ease-in-out;
+    --transition-chaos: 300ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Seriousness Level Colors - Blue Shades */
+    --level-mild: #60a5fa;
+    /* Light Blue */
+    --level-moderate: #3b82f6;
+    /* Medium Blue */
+    --level-severe: #2563eb;
+    /* Dark Blue */
+    --level-unhinged: #1e3a8a;
+    /* Deep Blue */
+}
+
+/* Dark mode enhancements */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-primary: #000000;
+        --bg-secondary: #0d1117;
+        --bg-tertiary: #161b22;
+    }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #2563eb;
+        --secondary-color: #1e40af;
+        --accent-color: #60a5fa;
+        --bg-primary: #000000;
+        --text-primary: #ffffff;
+        --border-color: #3b82f6;
+    }
+}
